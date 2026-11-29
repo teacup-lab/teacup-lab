@@ -1,5 +1,3 @@
-### Hi, I'm Vitor 👋
-
 Video editor and content creator who started building small Mac tools with AI.
 I like apps that do one thing well and stay out of the way.
 
