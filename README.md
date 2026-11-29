@@ -1,7 +1,7 @@
-Video editor and content creator who started building small Mac tools with AI.
+Business administrator and video editor who started building small Mac tools with AI.
 I like apps that do one thing well and stay out of the way.
 
-<sub>🇧🇷 Editor de vídeo e criador de conteúdo, agora criando pequenos apps pro Mac com IA.</sub>
+<sub>🇧🇷 Administrador e editor de vídeo, agora criando pequenos apps pro Mac com IA.</sub>
 
 ---
 
