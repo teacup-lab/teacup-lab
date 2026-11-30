@@ -1,7 +1,7 @@
 Business administrator and video editor who started building small Mac tools with AI.
 I like apps that do one thing well and stay out of the way.
 
-<sub>🇧🇷 Administrador e editor de vídeo, agora criando pequenos apps pro Mac com IA.</sub>
+<sub>🇧🇷 Administrador e editor de vídeo, agora criando pequenos apps pra o Mac com IA.</sub>
 
 ---
 
