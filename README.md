@@ -1,4 +1,4 @@
-Business administrator and video editor who started building small Mac tools with AI.
+Free apps for Mac and Android
 
 
 ---
