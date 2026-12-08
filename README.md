@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  Little apps, brewed slowly. Free for Mac and Android.<br>
-  Small tools that do one thing well and stay out of the way. Free, open source, no tracking.
+  Little apps, brewed slowly. Apps for Mac and Android.<br>
+  
 </p>
 
 ---
