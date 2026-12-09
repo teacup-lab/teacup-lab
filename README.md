@@ -15,7 +15,7 @@
   <tr>
     <td width="96" valign="top">
       <a href="https://github.com/teacup-lab/signalo">
-        <img src="https://raw.githubusercontent.com/teacup-lab/signalo/main/Recursos/Signalo.png" width="80" alt="Signalo">
+        <img src="https://raw.githubusercontent.com/teacup-lab/signalo/main/docs/icon.png" width="80" alt="Signalo">
       </a>
     </td>
     <td valign="top">
@@ -29,7 +29,7 @@
   <tr>
     <td width="96" valign="top">
       <a href="https://github.com/teacup-lab/pulso">
-        <img src="https://raw.githubusercontent.com/teacup-lab/pulso/main/Recursos/Pulso.png" width="80" alt="Pulso">
+        <img src="https://raw.githubusercontent.com/teacup-lab/pulso/main/docs/icon.png" width="80" alt="Pulso">
       </a>
     </td>
     <td valign="top">
